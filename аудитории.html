@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="rgb(132 233 239)" />
+    <link rel="stylesheet" href="/общие.css">
+    <link rel="stylesheet" href="/компьютер.css" media="all and (min-resolution: 72dpi) and (max-resolution: 143dpi)">
+    <link rel="stylesheet" href="/телефон.css" media="all and (min-resolution: 144dpi)">
+    <title>Аудитории</title>
+    <link type="image/png" rel="icon" href="/logo-shalom.png">
+    <link rel="apple-touch-icon" href="/logo-shalom.png">
+    <script src="/бездействие.js"></script>
+    <style>
+        .колонки-аудитории a {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div id="страница">
+<table><tr><td><a href="/"><img id="logo" src="/logo.png"></a></td><td id="куаркод"></td></tr></table>
+<script>
+'use strict';
+(async () => {
+  'use strict';
+  let адрес = '';
+  try {
+    let чистыйПуть = window.location.pathname;
+    if (чистыйПуть.endsWith('index.html')) {
+      чистыйПуть = чистыйПуть.substring(0, чистыйПуть.length - 10);
+    }
+    const ответСервера = await fetch(`/ip.php?path=${encodeURIComponent(чистыйПуть)}`);
+    if (ответСервера.ok) {
+      const текстДанных = await ответСервера.text();
+      const сегменты = текстДанных.split(' ');
+      адрес = сегменты[0];
+      
+      // Выводим хит в счётчик на этой странице
+      const таблоСчетчика = document.getElementById('счётчик');
+      if (таблоСчетчика && сегменты[1]) {
+        таблоСчетчика.innerText = сегменты[1];
+      }
+    }
+  } catch (ошибка) {
+    console.warn('Ошибка сети:', ошибка);
+  }
+
+  if (адрес === '10.29.139.133' || адрес === '10.30.0.50') {
+    const код_пробел_адреса = document.getElementById('куаркод');
+    if (код_пробел_адреса) {
+      код_пробел_адреса.innerHTML = '<img width="164" height="164" src="/адрес.gif">';
+    }
+  }
+})();
+</script>
+<h1><a href="/">Расписание занятий 8 июня — 3 июля 2026 г.</a></h1>
+<h1 id="заголовок">Аудитории</h1>
+<div class="колонки-аудитории">
+<div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="104.html#заголовок">104</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="110.html#заголовок">110</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="202.html#заголовок">202</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="203.html#заголовок">203</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="204.html#заголовок">204</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="205.html#заголовок">205</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="206.html#заголовок">206</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="207.html#заголовок">207</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="302.html#заголовок">302</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="303.html#заголовок">303</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="304.html#заголовок">304</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="305.html#заголовок">305</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="307.html#заголовок">307</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="309.html#заголовок">309</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="401.html#заголовок">401</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="402.html#заголовок">402</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="403.html#заголовок">403</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="404.html#заголовок">404</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="407.html#заголовок">407</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="501.html#заголовок">501</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="502.html#заголовок">502</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="503.html#заголовок">503</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="505.html#заголовок">505</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="507.html#заголовок">507</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="508.html#заголовок">508</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="дист.html#заголовок">дист</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="к-410.html#заголовок">к-410</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="к-411.html#заголовок">к-411</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="маст.html#заголовок">маст</a></div><br /><div style="display: inline-block; vertical-align: top; margin: 0.2em 0.1em;"><a href="с_кч_з.html#заголовок">с/з</a></div><br /></div>
+</div>
+<div id="вверх">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 34 34" enable-background="new 0 0 50 50">
+<path d="M 33 25 L 25 17 L 17 25" style="fill: none; stroke: black; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;"/>
+<path d="M 25 17 v 17" style="stroke: black; stroke-width: 2; stroke-linecap: round;"/>
+<path d="M 25 9 A 16 16 0 0 1 41 25 A 16 16 0 0 1 25 41 A 16 16 0 0 1 9 25 A 16 16 0 0 1 25 9" style="stroke: rgb(200, 200, 200); stroke-width: 2; fill: none;"/>
+<path d="M 25 9 A 16 16 0 0 1 41 25 A 16 16 0 0 1 25 41 A 16 16 0 0 1 9 25 A 16 16 0 0 1 25 9" style="stroke: black; stroke-width: 2; stroke-linecap: round; fill: none; stroke-dasharray: 100.531; stroke-dashoffset: 10;" id="доля прокрутки"/>
+</svg>
+</div>
+<script src="/вверх.js"></script>
+<div id="счётчик"></div>
+</body>
+</html>

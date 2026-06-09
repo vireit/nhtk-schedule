@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#84e9ef">
+    <title>Этажи — Расписание</title>
+    <link type="image/png" rel="icon" href="/logo.png">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: 'Ubuntu', sans-serif;
+            font-size: 12pt;
+            line-height: 1.3;
+            background-color: #8ceaf2;
+            background-image: url('/background.png');
+            background-attachment: fixed;
+            background-position: center center;
+            background-size: cover;
+        }
+
+        #main-container {
+            max-width: 800px;
+            padding: 20px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        a {
+            color: #0d33f4;
+            text-decoration: underline !important;
+        }
+        a:visited {
+            color: #092688;
+        }
+
+        h1 {
+            font-size: 18pt;
+            margin: 0.5em 0;
+            font-weight: bold;
+        }
+
+        .floors-grid {
+            margin-top: 20px;
+        }
+        .floors-grid p {
+            margin: 0 0 15px 0;
+            font-size: 14pt;
+        }
+        .floors-grid a {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div id="main-container">
+    <table>
+        <tr>
+            <td>
+                <a href="/"><img id="logo" src="/logo.png" alt="НХТК" style="max-width: 500px; height: auto; display: block;"></a>
+            </td>
+        </tr>
+    </table>
+
+    <h1><a href="/">Расписание занятий 8 июня — 3 июля 2026 г.</a></h1>
+    <h1 id="заголовок">Этажи</h1>
+
+    <div class="floors-grid">
+        <p><a href="1этаж.html#заголовок">1 этаж</a></p>
+        <p><a href="2этаж.html#заголовок">2 этаж</a></p>
+        <p><a href="3этаж.html#заголовок">3 этаж</a></p>
+        <p><a href="4этаж.html#заголовок">4 этаж</a></p>
+        <p><a href="5этаж.html#заголовок">5 этаж</a></p>
+    </div>
+</div>
+
+</body>
+</html>
